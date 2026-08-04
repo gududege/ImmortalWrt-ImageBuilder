@@ -67,8 +67,7 @@ CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-i18n-wol-zh-cn"
 # 文件系统驱动
 CUSTOM_PACKAGES="$CUSTOM_PACKAGES kmod-fs-exfat kmod-fs-ext4"
 # 管理工具
-CUSTOM_PACKAGES="$CUSTOM_PACKAGES curl wget-ssl ip-full unzip mtr ethtool bind-dig bind-tools htop"
-CUSTOM_PACKAGES="$CUSTOM_PACKAGES iperf3 luci-app-iperf3"
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES curl wget-ssl ip-full unzip mtr ethtool bind-dig bind-tools htop iperf3"
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-i18n-3cat-zh-cn"
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-i18n-3ginfo-lite-zh-cn"
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-i18n-acl-zh-cn"
